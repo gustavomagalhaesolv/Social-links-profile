@@ -19,19 +19,9 @@ In my third project, I focused on introducing more dynamism and cleaning up the 
 
 ## 📸 Project Preview
 
-- [Live Demo here]
-<img width="1366" height="694" alt="image" src="./assets/images/final solution.png" />
+- [Preview]
+<img width="1366" height="694" alt="image" src="./design/Preview.png" />
 
 - [Solution URL here](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ)
 
-
-## 🚀 Challenge Goal
-
-The goal of this challenge was to practice frontend development skills and build a responsive project using HTML and CSS. 
-
-## 📚 What I Learned
-
-- Better page structuring
-- UI improvement techniquess
-- CSS positioning and layout
-- Writing cleaner frontend code
+- [Live demo here](https://gustavomagalhaesolv.github.io/Social-links-profile/)
